@@ -1,11 +1,22 @@
 # Install
 
-Starfish Site installs with a double-click, like other programs. The setup program for Windows and the disk image for a Mac come from the admin of the main device, together with the invitation. Starfish Site runs on any of these computers, with or without a graphics card.
+Starfish Site installs with a double-click, like other programs. The setup program for Windows and the disk image for a Mac come from the admin of the main device, together with the invitation, and [Get the files](#get-the-files) shows how to download them. Starfish Site runs on any of these computers, with or without a graphics card.
 
 | System | What it needs |
 | --- | --- |
 | Windows | Windows 10 or 11, 64-bit, and no administrator rights |
 | Mac | A Mac with an Apple chip, such as M1 to M4 |
+
+## Get the files
+
+The admin of the main device shares one folder with you, for example through a OneDrive link in an email. The folder holds the setup program, your invitation and, when the admin prepared them, the cases this computer trains on.
+
+1. Click the link. The shared folder opens in your web browser. If the page asks you to sign in, use the account that the admin shared the folder with.
+2. Click **Download** at the top of the page. The browser saves the whole folder as one zip file in your **Downloads** folder.
+3. Unpack the zip file before you go on. On Windows, right-click it, choose **Extract All...** and click **Extract**. On a Mac, double-click it. Safari often unpacks it by itself, and the folder then already sits in **Downloads**.
+4. Move the unpacked folder to the desktop.
+
+A folder on a USB stick needs only step 4.
 
 ## On Windows
 

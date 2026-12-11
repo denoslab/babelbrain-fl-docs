@@ -4,7 +4,7 @@ Starfish Site is the app that lets a computer at a site take part in training. I
 
 ## What you need
 
-The admin of the main device gives you three things, often together in one folder.
+The admin of the main device gives you three things in one folder, for example through a OneDrive link.
 
 | Item | What it is |
 | --- | --- |
@@ -16,7 +16,7 @@ Windows needs no administrator rights for the setup. A Mac may ask for your pass
 
 ## Steps
 
-1. Copy the folder from the admin to the desktop of this computer.
+1. Download the folder from the admin's link, unpack the zip file and move the folder to the desktop of this computer, as [Get the files](install.md#get-the-files) shows. A folder on a USB stick only needs copying to the desktop.
 2. Install Starfish Site. On Windows, double-click the setup program. If Windows warns about an unknown publisher, click **More info** and then **Run anyway**. Click **Next** through the setup, keep **Start Starfish Site** ticked on its last page and click **Finish**. On a Mac, follow [Install](install.md#on-a-mac).
 3. The **Starfish Site Setup Wizard** opens. Click **Next**.
 4. On the page **Open your invitation**, click **Browse...** and open the invitation file. Type a name for this computer in **Name this computer**, such as Hospital A, Room 3, and click **Next**.
@@ -32,7 +32,7 @@ If a window shows a message you do not expect, look it up in [When Something See
 
 | Page | What it covers |
 | --- | --- |
-| [Install](install.md) | The setup on Windows and on a Mac |
+| [Install](install.md) | Getting the files, and the setup on Windows and on a Mac |
 | [Set Up This Computer](set-up.md) | The five pages of the setup wizard |
 | [The Main Window](main-window.md) | What each tab shows, starting and stopping, and the starfish icon |
 | [When Something Seems Wrong](something-wrong.md) | The messages of the app and what to do about each |
