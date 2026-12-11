@@ -67,3 +67,9 @@
 .bbfl-diagram .note {
   fill: var(--md-default-fg-color);
 }
+
+/* Pictures of the Starfish Site windows */
+.md-typeset img[src*="assets/app/"] {
+  border: 1px solid var(--md-default-fg-color--lighter);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}

@@ -1,5 +1,8 @@
 # BabelBrain FL
 
+!!! tip "People at the sites start here"
+    Clinicians and staff at a site use Starfish Site, the desktop app for Windows and macOS. [Quick Steps](app/quick-steps.md) takes a computer from the files of the admin to its first round of training, with windows and buttons and no command line. The sections from Getting Started on use the command line and serve the lab's admin and developers.
+
 BabelBrain FL fine-tunes the tFUS-FNO model on the samples of several labs at once. tFUS-FNO is a Fourier neural operator that predicts the transcranial ultrasound fields BabelBrain simulates. Every lab keeps its samples on its own computers, and the model learns from all of them through federated learning on [Starfish-FL](https://github.com/denoslab/starfish-fl). These pages set up the testbed on the university network and walk through a federated run, from installing a site to reading the evaluation gate.
 
 <figure class="bbfl-figure">
@@ -43,7 +46,7 @@ One workstation runs the Starfish-FL router with its PostgreSQL database. The ro
 
 ### Sites
 
-Every lab computer that trains runs starfish-site, the native Starfish-FL site for Ubuntu and macOS. A site reads its lab's sample store in place, trains the current model on it and sends its weight update to the router. [Quick Installation](getting-started/quick-installation.md) sets one up.
+Every lab computer that trains runs a site. People at the sites use Starfish Site, the desktop app for Windows and macOS, and the lab's admin and developers can also run its engine `starfish-site` from the command line. A site reads its lab's sample store in place, trains the current model on it and sends its weight update to the router. [Quick Steps](app/quick-steps.md) sets up the app, and [Quick Installation](getting-started/quick-installation.md) the command.
 
 ### Coordinator
 
@@ -51,9 +54,10 @@ One site also holds a held-out test set. It averages the updates of all sites, s
 
 ## Getting Started
 
-1. [Quick Installation](getting-started/quick-installation.md) installs a site and tests the computer, with no router involved.
-2. [First Run](getting-started/first-run.md) enrols the site with a code from the admin and joins a run.
-3. [A Federated Run on Synthetic Stores](tutorials/synthetic-run.md) runs a test router and three sites on one computer, for admins and anyone who wants to see a whole run.
+1. [Quick Steps](app/quick-steps.md) installs Starfish Site and sets up a computer for the people at a site.
+2. [Quick Installation](getting-started/quick-installation.md) installs a site from the command line and tests the computer, with no router involved.
+3. [First Run](getting-started/first-run.md) enrols the site with a code from the admin and joins a run.
+4. [A Federated Run on Synthetic Stores](tutorials/synthetic-run.md) runs a test router and three sites on one computer, for admins and anyone who wants to see a whole run.
 
 ## Status
 

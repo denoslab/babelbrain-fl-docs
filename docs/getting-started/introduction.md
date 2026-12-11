@@ -29,4 +29,4 @@ A site's log names the state of its run at each step. A round passes through Sta
 
 ## Where to go next
 
-Practitioners continue with [Quick Installation](quick-installation.md) and [First Run](first-run.md). Admins start with [Main Device](../main-device/introduction.md) and can rehearse a whole run with [A Federated Run on Synthetic Stores](../tutorials/synthetic-run.md).
+People at the sites who use the app continue with [Quick Steps](../app/quick-steps.md). Practitioners who work from the command line continue with [Quick Installation](quick-installation.md) and [First Run](first-run.md). Admins start with [Main Device](../main-device/introduction.md) and can rehearse a whole run with [A Federated Run on Synthetic Stores](../tutorials/synthetic-run.md).

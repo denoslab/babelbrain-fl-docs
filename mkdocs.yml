@@ -59,6 +59,13 @@ extra_css:
 
 nav:
   - Home: index.md
+  - Starfish Site:
+      - Quick Steps: app/quick-steps.md
+      - Install: app/install.md
+      - Set Up This Computer: app/set-up.md
+      - The Main Window: app/main-window.md
+      - When Something Seems Wrong: app/something-wrong.md
+      - Update and Remove: app/update-and-remove.md
   - Getting Started:
       - Introduction: getting-started/introduction.md
       - Quick Installation: getting-started/quick-installation.md
