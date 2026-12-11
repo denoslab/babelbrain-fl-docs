@@ -7,12 +7,14 @@ A new version of Starfish Site comes from the admin as a new setup program or di
 1. Click **Exit** in the menu **File** of Starfish Site. The setup asks you to close Starfish Site when it finds the app still open.
 2. Double-click the new setup program and click through it as in [Install](install.md#on-windows). The setup stops Starfish before it replaces its files.
 3. With **Start Starfish Site** ticked on the last page of the setup, Starfish Site opens again when the setup ends.
+4. The update leaves Starfish stopped. Click **Start** on the **Status** tab.
 
 ## Update on a Mac
 
 1. Click **Exit** in the menu **File**, and answer **Yes** to stop Starfish as well.
 2. Double-click the new disk image and drag **Starfish Site** onto **Applications**. Click **Replace** when the Finder asks.
 3. Open Starfish Site from **Applications**.
+4. Click **Start** on the **Status** tab.
 
 ## Remove on Windows
 
